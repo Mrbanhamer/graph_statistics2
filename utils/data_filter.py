@@ -1,4 +1,4 @@
-from data_extraction import extract_data
+from utils.data_extraction import extract_data
 
 def get_laptop_features(**kwargs):
     """
